@@ -1,0 +1,9 @@
+main: su.nightexpress.excellentgangs.GangsPlugin
+name: ExcellentGangs
+description: A lightweight and modern player teams plugin.
+version: '1.0.0'
+depend:
+  - nightcore
+softdepend:
+  - PlaceholderAPI
+api-version: 1.21

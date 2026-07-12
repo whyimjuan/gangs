@@ -1,0 +1,24 @@
+package su.nightexpress.excellentgangs.gang.rank;
+
+public enum GangPermission {
+   ALL,
+   KICK_MEMBER,
+   INVITE_MEMBER,
+   PROMOTE_MEMBER,
+   DEMOTE_MEMBER,
+   TELEPORT_TO_MEMBER,
+   VIEW_MEMBER_INVENTORY,
+   TOGGLE_FRIENDLY_FIRE,
+   VIEW_VAULT,
+   USE_VAULT,
+   VIEW_BANK,
+   DEPOSIT_TO_BANK,
+   WITHDRAW_FROM_BANK,
+   UPGRADE_LEVEL,
+   RENAME;
+
+   // $FF: synthetic method
+   private static GangPermission[] $values() {
+      return new GangPermission[]{ALL, KICK_MEMBER, INVITE_MEMBER, PROMOTE_MEMBER, DEMOTE_MEMBER, TELEPORT_TO_MEMBER, VIEW_MEMBER_INVENTORY, TOGGLE_FRIENDLY_FIRE, VIEW_VAULT, USE_VAULT, VIEW_BANK, DEPOSIT_TO_BANK, WITHDRAW_FROM_BANK, UPGRADE_LEVEL, RENAME};
+   }
+}
